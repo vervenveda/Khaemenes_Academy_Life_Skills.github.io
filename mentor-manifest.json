@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "sourceId": "khaemenes.life-skills",
+  "name": "Life Skills & Practical Independence",
+  "classification": "educational",
+  "homepage": "https://vervenveda.com/Khaemenes_Academy_Life_Skills.github.io/",
+  "mentorSearchable": true,
+  "audiences": [
+    "higher-learning",
+    "adult",
+    "parent"
+  ],
+  "roles": [
+    "parent",
+    "educator"
+  ],
+  "inventoryAuthority": "source-owned-reference-doorways",
+  "resources": [
+    {
+      "id": "course-outlines",
+      "title": "Life Skills Course Outlines",
+      "url": "https://vervenveda.com/Khaemenes_Academy_Life_Skills.github.io/courses/index.html",
+      "description": "Source-owned educational or creative reference doorway; content, safety, rights and readiness require separate review.",
+      "classification": "educational",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "life skills",
+        "practical independence"
+      ],
+      "tags": [
+        "life skills",
+        "practical independence"
+      ],
+      "mentorEligible": true,
+      "requiresExplicitQuery": true,
+      "resourceType": "reference-doorway",
+      "inventoryAuthority": "source-owned-reference-doorways",
+      "policyTags": [
+        "reference-only",
+        "no-training-approval"
+      ]
+    },
+    {
+      "id": "preschool-catalog",
+      "title": "Preschool Life Skills",
+      "url": "https://vervenveda.com/Khaemenes_Academy_Life_Skills.github.io/courses/preschool/index.html",
+      "description": "Source-owned educational or creative reference doorway; content, safety, rights and readiness require separate review.",
+      "classification": "educational",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "preschool",
+        "life skills"
+      ],
+      "tags": [
+        "preschool",
+        "life skills"
+      ],
+      "mentorEligible": true,
+      "requiresExplicitQuery": true,
+      "resourceType": "reference-doorway",
+      "inventoryAuthority": "source-owned-reference-doorways",
+      "policyTags": [
+        "reference-only",
+        "no-training-approval"
+      ]
+    },
+    {
+      "id": "kindergarten-catalog",
+      "title": "Kindergarten Life Skills",
+      "url": "https://vervenveda.com/Khaemenes_Academy_Life_Skills.github.io/courses/kindergarten/index.html",
+      "description": "Source-owned educational or creative reference doorway; content, safety, rights and readiness require separate review.",
+      "classification": "educational",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "kindergarten",
+        "life skills"
+      ],
+      "tags": [
+        "kindergarten",
+        "life skills"
+      ],
+      "mentorEligible": true,
+      "requiresExplicitQuery": true,
+      "resourceType": "reference-doorway",
+      "inventoryAuthority": "source-owned-reference-doorways",
+      "policyTags": [
+        "reference-only",
+        "no-training-approval"
+      ]
+    },
+    {
+      "id": "culinary-pathway",
+      "title": "Culinary Arts & Food Independence",
+      "url": "https://vervenveda.com/Khaemenes_Academy_Life_Skills.github.io/courses/culinary-independence/index.html",
+      "description": "Source-owned educational or creative reference doorway; content, safety, rights and readiness require separate review.",
+      "classification": "educational",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "culinary education",
+        "food independence"
+      ],
+      "tags": [
+        "culinary education",
+        "food independence"
+      ],
+      "mentorEligible": true,
+      "requiresExplicitQuery": true,
+      "resourceType": "reference-doorway",
+      "inventoryAuthority": "source-owned-reference-doorways",
+      "policyTags": [
+        "reference-only",
+        "no-training-approval",
+        "supervision-required"
+      ]
+    }
+  ],
+  "discoveryBoundary": {
+    "trainingApproved": false,
+    "automaticTranscriptCredit": false,
+    "scope": "Explicit-query parent/educator reference discovery only. Not content retrieval, private record access, training approval or certification.",
+    "sourceRevision": "bb27e7011718131fd244e3d769c6b088e008c96f"
+  },
+  "updated": "2026-11-29"
+}
